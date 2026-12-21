@@ -33,7 +33,7 @@ ZipLoom checks the code before it goes live, explains each problem in plain Engl
 
 ### Try it without an account
 
-Run a free check on any live site at **[ziploom.dev](https://ziploom.dev/?utm_source=github)**.
+Run a free security check on any live site, no account needed: **[ziploom.dev/tools/quick-scan](https://ziploom.dev/tools/quick-scan?utm_source=github)**. It checks security headers, email security, exposed source maps, CORS and more in seconds.
 
 ### Report a security issue
 
